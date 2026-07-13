@@ -1,0 +1,25 @@
+menu "WiFi HTTP Configuration"
+
+    config WIFI_MAXIMUM_RETRY
+        int "Maximum WiFi connection retries"
+        default 5
+
+    config OPENWEATHER_API_KEY
+        string "OpenWeatherMap API key"
+        default ""
+        help
+            API key used for requests to api.openweathermap.org.
+
+    config PORTAL_AP_SSID
+        string "Captive portal AP name (SSID)"
+        default "ESP32-Config"
+        help
+            The WiFi network name clients connect to for configuration.
+
+    config PORTAL_AP_PASS
+        string "Captive portal AP password"
+        default ""
+        help
+            Leave empty for an open (no-password) AP.
+
+endmenu

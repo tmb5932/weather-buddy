@@ -1,0 +1,10 @@
+build/
+sdkconfig
+sdkconfig.old
+.vscode/.espressif/
+.vscode/c_cpp_properties.json
+*.log
+
+.DS_Store
+.vscode
+.devcontainer
