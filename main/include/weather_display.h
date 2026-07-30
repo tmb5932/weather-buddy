@@ -10,18 +10,14 @@
 #define WEATHER_LCD_WIDTH   480
 #define WEATHER_LCD_HEIGHT  320
 
-/*
- * Edit these for your board wiring. The display and shared button are expected
- * to be present.
- */
 #define WEATHER_LCD_SPI_HOST            SPI2_HOST
-#define WEATHER_LCD_PIN_MOSI            GPIO_NUM_11
-#define WEATHER_LCD_PIN_MISO            GPIO_NUM_NC
-#define WEATHER_LCD_PIN_SCLK            GPIO_NUM_12
+#define WEATHER_LCD_PIN_MOSI            GPIO_NUM_13
+#define WEATHER_LCD_PIN_MISO            GPIO_NUM_46
+#define WEATHER_LCD_PIN_SCLK            GPIO_NUM_14
 #define WEATHER_LCD_PIN_CS              GPIO_NUM_10
-#define WEATHER_LCD_PIN_DC              GPIO_NUM_14
-#define WEATHER_LCD_PIN_RST             GPIO_NUM_18
-#define WEATHER_LCD_PIN_BK              GPIO_NUM_17
+#define WEATHER_LCD_PIN_DC              GPIO_NUM_11
+#define WEATHER_LCD_PIN_RST             GPIO_NUM_12
+#define WEATHER_LCD_PIN_BK              GPIO_NUM_9
 #define WEATHER_LCD_PIXEL_CLOCK_HZ      (40 * 1000 * 1000)
 #define WEATHER_LCD_BACKLIGHT_ON_LEVEL  1
 
@@ -30,7 +26,7 @@
  * - held during startup: open captive portal
  * - pressed after display init: toggle display on/off
  */
-#define WEATHER_DISPLAY_BUTTON_GPIO          GPIO_NUM_2
+#define WEATHER_DISPLAY_BUTTON_GPIO          GPIO_NUM_7
 #define WEATHER_DISPLAY_BUTTON_ACTIVE_LEVEL  0
 #define WEATHER_DISPLAY_BUTTON_DEBOUNCE_MS   50
 

@@ -187,8 +187,8 @@ esp_err_t temp_sensor_set_shutdown(bool shutdown)
 esp_err_t quick_setup_temp_sensor(void) {
     temp_sensor_config_t temp_cfg = {
         .i2c_port = I2C_NUM_0,
-        .sda_gpio = GPIO_NUM_8,
-        .scl_gpio = GPIO_NUM_9,
+        .sda_gpio = GPIO_NUM_1,
+        .scl_gpio = GPIO_NUM_2,
         .i2c_freq_hz = TMP102_DEFAULT_I2C_FREQ_HZ,
         .device_addr = TMP102_DEFAULT_ADDR,
     };
