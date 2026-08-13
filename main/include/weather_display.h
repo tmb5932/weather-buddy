@@ -26,7 +26,7 @@
  * - held during startup: open captive portal
  * - pressed after display init: toggle display on/off
  */
-#define WEATHER_DISPLAY_BUTTON_GPIO          GPIO_NUM_7
+#define WEATHER_DISPLAY_BUTTON_GPIO          GPIO_NUM_16
 #define WEATHER_DISPLAY_BUTTON_ACTIVE_LEVEL  0
 #define WEATHER_DISPLAY_BUTTON_DEBOUNCE_MS   50
 

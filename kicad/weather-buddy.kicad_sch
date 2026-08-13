@@ -11,6 +11,187 @@
 		(comment 1 "Travis Brown")
 	)
 	(lib_symbols
+		(symbol "Connector:Conn_01x02_Pin"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x02_Pin"
+				(at 0 -5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x02, script generated"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Conn_01x02_Pin_1_1"
+				(rectangle
+					(start 0.8636 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(rectangle
+					(start 0.8636 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy 0.8636 0)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -2.54) (xy 0.8636 -2.54)
+					)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -2.54 180)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:Conn_01x09_Pin"
 			(pin_names
 				(offset 1.016)
@@ -2733,6 +2914,12 @@
 		(uuid "503863f0-6ba9-4073-9753-7fede0b2490d")
 	)
 	(junction
+		(at 80.01 127)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "7ee3f8ed-a8f2-4e37-9bf3-1695f9a724cf")
+	)
+	(junction
 		(at 146.05 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2781,10 +2968,6 @@
 	(no_connect
 		(at 105.41 67.31)
 		(uuid "3d69713a-4063-4006-a708-ebda8bae893c")
-	)
-	(no_connect
-		(at 54.61 49.53)
-		(uuid "4dcd6ccb-efc4-4ba3-9f22-f2d5efde826e")
 	)
 	(no_connect
 		(at 54.61 62.23)
@@ -2907,6 +3090,26 @@
 			(type default)
 		)
 		(uuid "076abf71-b1f7-4a80-af4f-28c5862c6af4")
+	)
+	(wire
+		(pts
+			(xy 36.83 127) (xy 80.01 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08418850-2239-491c-9c34-c0b3b85b3e17")
+	)
+	(wire
+		(pts
+			(xy 36.83 63.5) (xy 36.83 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "187fd3e6-a737-4f7e-aecd-a46c5020a0f5")
 	)
 	(wire
 		(pts
@@ -3090,7 +3293,7 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 125.73) (xy 80.01 129.54)
+			(xy 80.01 125.73) (xy 80.01 127)
 		)
 		(stroke
 			(width 0)
@@ -3137,6 +3340,16 @@
 			(type default)
 		)
 		(uuid "aa19a3de-232a-4754-84ec-14333ca58179")
+	)
+	(wire
+		(pts
+			(xy 36.83 49.53) (xy 54.61 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "adb27046-cb42-43d0-abbd-f6db5aed7066")
 	)
 	(wire
 		(pts
@@ -3200,6 +3413,16 @@
 	)
 	(wire
 		(pts
+			(xy 80.01 127) (xy 80.01 129.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c235a3de-0956-4786-b002-ec0c07fe3b46")
+	)
+	(wire
+		(pts
 			(xy 147.32 87.63) (xy 149.86 87.63)
 		)
 		(stroke
@@ -3257,6 +3480,16 @@
 			(type default)
 		)
 		(uuid "df990154-0ac5-49c2-9108-83b039dbe441")
+	)
+	(wire
+		(pts
+			(xy 36.83 49.53) (xy 36.83 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5bf2e72-8b47-4b29-aecb-90938a644e89")
 	)
 	(wire
 		(pts
@@ -4222,6 +4455,86 @@
 			(project "weather-buddy"
 				(path "/41c59f8f-6f15-49c8-9a85-2fcccaa879d6"
 					(reference "TP1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:Conn_01x02_Pin")
+		(at 31.75 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b0c2b59b-0842-42cd-aa2c-16183226237e")
+		(property "Reference" "J3"
+			(at 32.385 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Button breakout"
+			(at 32.385 58.42 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
+			(at 31.75 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 31.75 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated"
+			(at 31.75 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2cf498aa-5776-43b6-b78b-13ba66a60486")
+		)
+		(pin "2"
+			(uuid "e79cb494-2c86-48cf-a17e-06b8871b6dcc")
+		)
+		(instances
+			(project "weather-buddy"
+				(path "/41c59f8f-6f15-49c8-9a85-2fcccaa879d6"
+					(reference "J3")
 					(unit 1)
 				)
 			)
